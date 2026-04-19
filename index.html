@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="LicitaBase">
-  <meta name="theme-color" content="#185FA5">
+  <meta name="theme-color" content="#0D9488">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LicitaBase — LicitaBase</title>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
@@ -21,11 +21,11 @@
   --s3:#1c1c1c;
   --b1:#252525;
   --b2:#303030;
-  --nh:#185FA5;
-  --nho:#378ADD;
-  --nhd:#0C447C;
-  --nha:rgba(24,95,165,.15);
-  --nha2:rgba(24,95,165,.07);
+  --nh:#0D9488;
+  --nho:#14B8A6;
+  --nhd:#0F766E;
+  --nha:rgba(13,148,136,.15);
+  --nha2:rgba(13,148,136,.07);
   --g1:#22c55e;
   --g2:#4ade80;
   --y1:#eab308;
@@ -49,11 +49,11 @@
   --s3:#e8eaed;
   --b1:#e2e5ea;
   --b2:#d0d4db;
-  --nh:#185FA5;
-  --nho:#378ADD;
-  --nhd:#0C447C;
-  --nha:rgba(24,95,165,.10);
-  --nha2:rgba(24,95,165,.05);
+  --nh:#0D9488;
+  --nho:#14B8A6;
+  --nhd:#0F766E;
+  --nha:rgba(13,148,136,.10);
+  --nha2:rgba(13,148,136,.05);
   --g1:#16a34a;
   --g2:#22c55e;
   --y1:#ca8a04;
@@ -90,8 +90,8 @@ body{background:var(--bg);color:var(--t1);font-family:'Outfit',sans-serif;min-he
 .sb-logomark{
   width:46px;height:46px;
   border-radius:12px;
-  background:rgba(24,95,165,.15);
-  border:1px solid rgba(24,95,165,.25);
+  background:rgba(13,148,136,.15);
+  border:1px solid rgba(13,148,136,.25);
   display:flex;align-items:center;justify-content:center;
   flex-shrink:0;
   overflow:hidden;
@@ -142,7 +142,7 @@ body{background:var(--bg);color:var(--t1);font-family:'Outfit',sans-serif;min-he
   font-size:11px;font-family:'Outfit',sans-serif;
   transition:border-color .15s;
 }
-.api-inp:focus{outline:none;border-color:var(--nh);box-shadow:0 0 0 3px rgba(24,95,165,.1)}
+.api-inp:focus{outline:none;border-color:var(--nh);box-shadow:0 0 0 3px rgba(13,148,136,.1)}
 .api-inp::placeholder{color:var(--t4)}
 .api-status{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:11px;color:var(--t3)}
 .dot{width:6px;height:6px;border-radius:50%;background:var(--t3);flex-shrink:0}
@@ -172,7 +172,7 @@ body{background:var(--bg);color:var(--t1);font-family:'Outfit',sans-serif;min-he
 @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 
 /* ─── LIGHT MODE AJUSTES ─────────────────── */
-[data-theme="light"] .sb-item.on{background:var(--nha);color:#185FA5}
+[data-theme="light"] .sb-item.on{background:var(--nha);color:#0D9488}
 [data-theme="light"] .card-kpi{border:1px solid var(--b1)}
 [data-theme="light"] input,[data-theme="light"] select,[data-theme="light"] textarea{color:var(--t1) !important;background:var(--s2) !important;border-color:var(--b1) !important}
 [data-theme="light"] .modal-box{background:var(--s1) !important;border-color:var(--b1) !important}
@@ -188,14 +188,14 @@ body{background:var(--bg);color:var(--t1);font-family:'Outfit',sans-serif;min-he
   cursor:pointer;border:none;transition:all .15s;white-space:nowrap;
 }
 .btn-nh{background:var(--nh);color:#fff}
-.btn-nh:hover{background:var(--nho);transform:translateY(-1px);box-shadow:0 4px 14px rgba(24,95,165,.3)}
+.btn-nh:hover{background:var(--nho);transform:translateY(-1px);box-shadow:0 4px 14px rgba(13,148,136,.3)}
 .btn-ghost{background:transparent;color:var(--t2);border:1px solid var(--b1)}
 .btn-ghost:hover{background:var(--s3);color:var(--t1)}
 .btn-sm{padding:6px 12px;font-size:12px}
 .btn-del{background:rgba(239,68,68,.1);color:var(--r2);border:1px solid rgba(239,68,68,.2);padding:5px 10px;font-size:11px}
 .btn-del:hover{background:rgba(239,68,68,.2)}
-.btn-edit{background:rgba(24,95,165,.1);color:var(--nho);border:1px solid rgba(24,95,165,.2);padding:5px 10px;font-size:11px}
-.btn-edit:hover{background:rgba(24,95,165,.2)}
+.btn-edit{background:rgba(13,148,136,.1);color:var(--nho);border:1px solid rgba(13,148,136,.2);padding:5px 10px;font-size:11px}
+.btn-edit:hover{background:rgba(13,148,136,.2)}
 
 /* ─── TOOLBAR ────────────────────────────── */
 .toolbar{display:flex;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap}
@@ -273,7 +273,7 @@ select{color-scheme:dark}
 .kcard.green {border-left-color:#22c55e;}
 .kcard.red   {border-left-color:#ef4444;}
 .kcard.yellow{border-left-color:#eab308;}
-.kcard.orange{border-left-color:#185FA5;}
+.kcard.orange{border-left-color:#0D9488;}
 .kcard.blue  {border-left-color:#3b82f6;}
 .kcard.dark  {border-left-color:#1e1e1e;}
 
@@ -314,7 +314,7 @@ select{color-scheme:dark}
   padding:10px 14px;
   background:rgba(255,255,255,.03);
   border-radius:8px;
-  border-left:3px solid rgba(24,95,165,.3);
+  border-left:3px solid rgba(13,148,136,.3);
   margin-bottom:16px;
   max-width:100%;
 }
@@ -363,7 +363,7 @@ textarea::placeholder{color:var(--t4);font-style:italic;}
 .kmeta{display:flex;align-items:center;gap:7px;}
 .kmeta-lbl{
   font-size:12px;text-transform:uppercase;
-  letter-spacing:.08em;font-weight:700;color:#185FA5;
+  letter-spacing:.08em;font-weight:700;color:#0D9488;
 }
 .kmeta-val{font-size:14px;color:var(--t1);font-weight:500;}
 .kmeta-val.hl{color:var(--nh);font-weight:800;font-size:16px;}
@@ -377,7 +377,7 @@ textarea::placeholder{color:var(--t4);font-style:italic;}
 .kfield{display:flex;flex-direction:column;gap:7px;}
 .kfield-lbl{
   font-size:12px;text-transform:uppercase;
-  letter-spacing:.08em;font-weight:700;color:#185FA5;
+  letter-spacing:.08em;font-weight:700;color:#0D9488;
 }
 .kfield-val{
   font-size:14px;color:var(--t1);
@@ -391,14 +391,14 @@ textarea::placeholder{color:var(--t4);font-style:italic;}
   display:inline-flex;align-items:center;justify-content:center;
   width:32px;height:32px;
   color:var(--nh);
-  background:rgba(24,95,165,.12);
-  border:1px solid rgba(24,95,165,.25);
+  background:rgba(13,148,136,.12);
+  border:1px solid rgba(13,148,136,.25);
   border-radius:8px;
   transition:all .15s;
   text-decoration:none;
   flex-shrink:0;
 }
-.klink:hover{background:rgba(24,95,165,.25);transform:scale(1.1);}
+.klink:hover{background:rgba(13,148,136,.25);transform:scale(1.1);}
 
 /* BOTÕES */
 
@@ -480,11 +480,11 @@ select{color-scheme:dark;}
 .cert-field select:focus{border-color:var(--nh);}
 .cert-card-actions{display:flex;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.05);}
 .btn-cert-save{
-  background:rgba(24,95,165,.12);color:var(--nh);border:1px solid rgba(24,95,165,.25);
+  background:rgba(13,148,136,.12);color:var(--nh);border:1px solid rgba(13,148,136,.25);
   padding:6px 14px;font-size:12px;font-weight:600;border-radius:7px;
   cursor:pointer;font-family:'Outfit',sans-serif;transition:all .15s;flex:1;
 }
-.btn-cert-save:hover{background:rgba(24,95,165,.22);}
+.btn-cert-save:hover{background:rgba(13,148,136,.22);}
 .btn-cert-del{
   background:rgba(239,68,68,.08);color:var(--r2);border:1px solid rgba(239,68,68,.15);
   padding:6px 12px;font-size:12px;font-weight:600;border-radius:7px;
@@ -501,7 +501,7 @@ select{color-scheme:dark;}
 
 /* ─── BADGES ─────────────────────────────── */
 .badge{display:inline-block;padding:3px 9px;border-radius:20px;font-size:11px;font-weight:700;white-space:nowrap}
-.b-nh{background:rgba(24,95,165,.15);color:var(--nho)}
+.b-nh{background:rgba(13,148,136,.15);color:var(--nho)}
 .b-green{background:rgba(34,197,94,.12);color:var(--g2)}
 .b-blue{background:rgba(59,130,246,.12);color:var(--b2_)}
 .b-yellow{background:rgba(234,179,8,.12);color:var(--y2)}
@@ -579,7 +579,7 @@ select{color-scheme:dark;}
 }
 .fg input:focus,.fg select:focus,.fg textarea:focus{
   outline:none;border-color:var(--nh);
-  box-shadow:0 0 0 3px rgba(24,95,165,.08);
+  box-shadow:0 0 0 3px rgba(13,148,136,.08);
 }
 .fg select option{background:var(--s2)}
 .fg textarea{resize:vertical;min-height:74px;line-height:1.5}
@@ -640,10 +640,10 @@ select{color-scheme:dark;}
   border-radius:12px;padding:20px 19px;
   position:relative;overflow:hidden;
 }
-.r-kpi.nh-accent{border-color:rgba(24,95,165,.3)}
+.r-kpi.nh-accent{border-color:rgba(13,148,136,.3)}
 .r-kpi.nh-accent::after{
   content:'';position:absolute;inset:0;
-  background:linear-gradient(135deg,rgba(24,95,165,.06) 0%,transparent 60%);
+  background:linear-gradient(135deg,rgba(13,148,136,.06) 0%,transparent 60%);
 }
 .rkpi-lbl{font-size:10px;color:var(--t3);text-transform:uppercase;letter-spacing:.08em;font-weight:700;margin-bottom:9px}
 .rkpi-val{font-size:32px;font-weight:800;line-height:1;font-family:'JetBrains Mono',monospace;letter-spacing:-1px;position:relative;z-index:1}
@@ -678,19 +678,19 @@ select{color-scheme:dark;}
 *{box-sizing:border-box;margin:0;padding:0}
 .doc-main{max-width:100%;margin:0;padding:20px 0 60px}
 .doc-card{background:#1a1a1a;border:1px solid #2a2a2a;border-radius:14px;padding:22px;margin-bottom:18px}
-.doc-card-title{font-size:11px;font-weight:800;color:#185FA5;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px;display:flex;align-items:center;gap:7px}
-.step-num{width:20px;height:20px;border-radius:50%;background:#185FA5;color:#000;font-size:10px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.doc-card-title{font-size:11px;font-weight:800;color:#0D9488;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px;display:flex;align-items:center;gap:7px}
+.step-num{width:20px;height:20px;border-radius:50%;background:#0D9488;color:#000;font-size:10px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 /* Empresa grid */
 .emp-grid{display:flex;flex-wrap:wrap;gap:8px}
 .emp-btn{display:flex;align-items:center;gap:8px;padding:9px 16px;border-radius:20px;border:2px solid #2a2a2a;background:#111;cursor:pointer;font-family:Outfit,sans-serif;font-size:13px;font-weight:700;color:#777;transition:all .2s}
-.emp-btn.on{background:rgba(24,95,165,.08)}
+.emp-btn.on{background:rgba(13,148,136,.08)}
 .emp-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
 /* Doc types */
 .doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .doc-btn{padding:14px 16px;border-radius:12px;border:2px solid #2a2a2a;background:#111;color:#777;font-size:13px;font-weight:700;cursor:pointer;font-family:Outfit,sans-serif;transition:all .2s;text-align:left;display:flex;flex-direction:column;gap:4px}
-.doc-btn.on{border-color:#185FA5;background:rgba(24,95,165,.08);color:#185FA5}
+.doc-btn.on{border-color:#0D9488;background:rgba(13,148,136,.08);color:#0D9488}
 .doc-btn .doc-sub{font-size:10px;font-weight:400;color:#555;margin-top:2px}
-.doc-btn.on .doc-sub{color:#185FA5aa}
+.doc-btn.on .doc-sub{color:#0D9488aa}
 /* Outras declarações submenu */
 .outras-grid{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid #2a2a2a;display:none}
 .outras-btn{padding:7px 14px;border-radius:20px;border:1px solid #2a2a2a;background:#111;color:#777;font-size:12px;font-weight:600;cursor:pointer;font-family:Outfit,sans-serif;transition:all .2s}
@@ -702,14 +702,14 @@ select{color-scheme:dark;}
 .fg.fc{grid-column:1/-1}
 label{font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.06em;font-weight:700}
 input,select,textarea{background:#111;border:1px solid #2a2a2a;border-radius:8px;color:#e5e5e5;font-family:Outfit,sans-serif;font-size:13px;padding:9px 12px;outline:none;transition:border .2s;width:100%}
-input:focus,select:focus,textarea:focus{border-color:rgba(24,95,165,.5)}
+input:focus,select:focus,textarea:focus{border-color:rgba(13,148,136,.5)}
 textarea{resize:vertical;min-height:70px;line-height:1.6}
 /* AI box */
 .ai-row{display:flex;gap:8px;margin-top:10px}
 .ai-row input{flex:1}
 .btn{padding:10px 18px;border-radius:9px;border:none;font-size:13px;font-weight:700;cursor:pointer;font-family:Outfit,sans-serif;display:inline-flex;align-items:center;gap:6px;transition:all .2s;white-space:nowrap}
-.btn-nh{background:#185FA5;color:#000}
-.btn-ghost{background:rgba(24,95,165,.1);border:1px solid rgba(24,95,165,.3);color:#185FA5}
+.btn-nh{background:#0D9488;color:#000}
+.btn-ghost{background:rgba(13,148,136,.1);border:1px solid rgba(13,148,136,.3);color:#0D9488}
 .btn-blue{background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.3);color:#60a5fa}
 .btn-green{background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.3);color:#22c55e}
 .btn-sm{padding:6px 12px;font-size:11px}
@@ -728,7 +728,7 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
 #tabela-proposta th .btn-rm-col:hover{opacity:1}
 #tabela-proposta td{border:1px solid #2a2a2a;padding:0;position:relative}
 #tabela-proposta td input,#tabela-proposta td textarea{background:transparent;border:none;color:#e5e5e5;font-family:Outfit,sans-serif;font-size:12px;padding:7px 9px;width:100%;outline:none;resize:none;overflow:hidden}
-#tabela-proposta td input:focus,#tabela-proposta td textarea:focus{background:rgba(24,95,165,.05);outline:1px solid rgba(24,95,165,.4)}
+#tabela-proposta td input:focus,#tabela-proposta td textarea:focus{background:rgba(13,148,136,.05);outline:1px solid rgba(13,148,136,.4)}
 #tabela-proposta td.col-num{background:#0f0f0f;text-align:center;font-size:11px;color:#555;font-weight:700;width:36px}
 #tabela-proposta td.col-num input{text-align:center;color:#555;font-weight:700;cursor:default}
 #tabela-proposta tr:hover td{background:rgba(255,255,255,.02)}
@@ -737,16 +737,16 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
 .btn-rm-row:hover{opacity:1}
 .total-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:#111;border-top:1px solid #2a2a2a;border-radius:0 0 10px 10px}
 .total-label{font-size:11px;color:#777;font-weight:700;text-transform:uppercase}
-.total-value{font-size:16px;font-weight:800;color:#185FA5}
+.total-value{font-size:16px;font-weight:800;color:#0D9488}
 /* Footer */
 .footer-btns{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
-.spin{width:16px;height:16px;border:2px solid #2a2a2a;border-top-color:#185FA5;border-radius:50%;animation:spin .7s linear infinite;display:inline-block;vertical-align:middle;margin-right:6px}
+.spin{width:16px;height:16px;border:2px solid #2a2a2a;border-top-color:#0D9488;border-radius:50%;animation:spin .7s linear infinite;display:inline-block;vertical-align:middle;margin-right:6px}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 
 /* ADJU highlight */
 .adju-yes{color:var(--g2);font-weight:700}
-.adju-tag{font-size:9px;font-weight:700;background:rgba(24,95,165,.12);color:var(--nh);padding:2px 7px;border-radius:4px;text-transform:uppercase;letter-spacing:.07em}
+.adju-tag{font-size:9px;font-weight:700;background:rgba(13,148,136,.12);color:var(--nh);padding:2px 7px;border-radius:4px;text-transform:uppercase;letter-spacing:.07em}
 
 @media(max-width:960px){
   #sb{width:58px;min-width:58px}
@@ -762,7 +762,7 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
   .print-area { display: block !important; }
   .no-print, #sidebar, .toolbar, .pills, .pag, .btn-del, .btn-edit-card,
   .kcard-body, .kcard-meta, button, input, select, textarea { display: none !important; }
-  .kcard { border: 1px solid #ddd !important; border-left: 4px solid #185FA5 !important;
+  .kcard { border: 1px solid #ddd !important; border-left: 4px solid #0D9488 !important;
     background: #fff !important; margin-bottom: 8px !important; page-break-inside: avoid; }
   .kcard.green { border-left-color: #22c55e !important; }
   .kcard.red   { border-left-color: #ef4444 !important; }
@@ -780,7 +780,7 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
   .page { display: none !important; }
   .page.print-active { display: block !important; }
 }
-.print-header { display: none; padding: 0 0 16px; border-bottom: 2px solid #185FA5; margin-bottom: 16px; }
+.print-header { display: none; padding: 0 0 16px; border-bottom: 2px solid #0D9488; margin-bottom: 16px; }
 
 </style>
   <!-- Firebase SDK -->
@@ -795,31 +795,31 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
   <div style="background:var(--s1);border:1px solid var(--b1);border-radius:20px;padding:44px 40px;width:340px;display:flex;flex-direction:column;gap:0;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.3)">
 
     <!-- Logo -->
-    <div style="width:60px;height:60px;border-radius:16px;background:var(--nha);border:1px solid rgba(24,95,165,.25);display:flex;align-items:center;justify-content:center;margin-bottom:18px">
+    <div style="width:60px;height:60px;border-radius:16px;background:var(--nha);border:1px solid rgba(13,148,136,.25);display:flex;align-items:center;justify-content:center;margin-bottom:18px">
       <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
-        <ellipse cx="18" cy="8" rx="8" ry="3.5" stroke="#185FA5" stroke-width="2"/>
-        <path d="M10 8v20c0 1.93 3.58 3.5 8 3.5s8-1.57 8-3.5V8" stroke="#185FA5" stroke-width="2" fill="none"/>
-        <ellipse cx="18" cy="17" rx="8" ry="3.5" stroke="#185FA5" stroke-width="2"/>
-        <ellipse cx="18" cy="26" rx="8" ry="3.5" stroke="#185FA5" stroke-width="2"/>
+        <ellipse cx="18" cy="8" rx="8" ry="3.5" stroke="#0D9488" stroke-width="2"/>
+        <path d="M10 8v20c0 1.93 3.58 3.5 8 3.5s8-1.57 8-3.5V8" stroke="#0D9488" stroke-width="2" fill="none"/>
+        <ellipse cx="18" cy="17" rx="8" ry="3.5" stroke="#0D9488" stroke-width="2"/>
+        <ellipse cx="18" cy="26" rx="8" ry="3.5" stroke="#0D9488" stroke-width="2"/>
         <circle cx="27" cy="29" r="5" fill="#1D9E75"/>
         <path d="M24.5 29l2 2 3.5-3.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </div>
 
-    <div style="font-size:24px;font-weight:800;color:var(--t1);letter-spacing:-.5px;margin-bottom:4px">Licita<span style="color:#185FA5">Base</span></div>
+    <div style="font-size:24px;font-weight:800;color:var(--t1);letter-spacing:-.5px;margin-bottom:4px">Licita<span style="color:#0D9488">Base</span></div>
     <div style="color:var(--t3);font-size:12px;margin-bottom:28px">Gestão de Licitações</div>
 
     <input id="login-email" type="email" placeholder="E-mail" autocomplete="email"
       style="width:100%;background:var(--s2);border:1px solid var(--b1);color:var(--t1);padding:11px 14px;border-radius:10px;font-size:14px;outline:none;font-family:inherit;margin-bottom:10px;transition:border-color .15s"
-      onfocus="this.style.borderColor='#185FA5'" onblur="this.style.borderColor=''">
+      onfocus="this.style.borderColor='#0D9488'" onblur="this.style.borderColor=''">
     <input id="login-senha" type="password" placeholder="Senha" autocomplete="current-password"
       onkeydown="if(event.key==='Enter')loginEmailSenha()"
       style="width:100%;background:var(--s2);border:1px solid var(--b1);color:var(--t1);padding:11px 14px;border-radius:10px;font-size:14px;outline:none;font-family:inherit;margin-bottom:18px;transition:border-color .15s"
-      onfocus="this.style.borderColor='#185FA5'" onblur="this.style.borderColor=''">
+      onfocus="this.style.borderColor='#0D9488'" onblur="this.style.borderColor=''">
 
     <button onclick="loginEmailSenha()" id="btn-login"
-      style="width:100%;background:#185FA5;color:#fff;border:none;padding:13px;border-radius:10px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit;transition:background .15s;letter-spacing:.01em"
-      onmouseover="this.style.background='#378ADD'" onmouseout="this.style.background='#185FA5'">
+      style="width:100%;background:#0D9488;color:#fff;border:none;padding:13px;border-radius:10px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit;transition:background .15s;letter-spacing:.01em"
+      onmouseover="this.style.background='#14B8A6'" onmouseout="this.style.background='#0D9488'">
       Entrar
     </button>
 
@@ -836,10 +836,10 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
   <div class="sb-top">
     <div class="sb-logomark">
       <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <ellipse cx="18" cy="8" rx="8" ry="3.5" stroke="#185FA5" stroke-width="2"/>
-          <path d="M10 8v20c0 1.93 3.58 3.5 8 3.5s8-1.57 8-3.5V8" stroke="#185FA5" stroke-width="2" fill="none"/>
-          <ellipse cx="18" cy="17" rx="8" ry="3.5" stroke="#185FA5" stroke-width="2"/>
-          <ellipse cx="18" cy="26" rx="8" ry="3.5" stroke="#185FA5" stroke-width="2"/>
+          <ellipse cx="18" cy="8" rx="8" ry="3.5" stroke="#0D9488" stroke-width="2"/>
+          <path d="M10 8v20c0 1.93 3.58 3.5 8 3.5s8-1.57 8-3.5V8" stroke="#0D9488" stroke-width="2" fill="none"/>
+          <ellipse cx="18" cy="17" rx="8" ry="3.5" stroke="#0D9488" stroke-width="2"/>
+          <ellipse cx="18" cy="26" rx="8" ry="3.5" stroke="#0D9488" stroke-width="2"/>
           <circle cx="27" cy="29" r="5" fill="#1D9E75"/>
           <path d="M24.5 29l2 2 3.5-3.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -980,11 +980,11 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
           Novo Edital
         </button>
         <div class="search"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg><input placeholder="Buscar edital..." id="q-editais" oninput="doQ('editais')"></div>
-        <button onclick="imprimirAba('editais')" title="Imprimir / PDF" style="background:rgba(24,95,165,.12);border:1px solid rgba(24,95,165,.25);color:var(--nh);padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>Imprimir</button>
+        <button onclick="imprimirAba('editais')" title="Imprimir / PDF" style="background:rgba(13,148,136,.12);border:1px solid rgba(13,148,136,.25);color:var(--nh);padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>Imprimir</button>
         <button onclick="exportarExcel('editais')" title="Exportar Excel" style="background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.25);color:#22c55e;padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Excel</button>
-        <button id="btn-prahoje-editais" onclick="filtrarPraHojeEditais()" style="background:rgba(24,95,165,.15);color:var(--nh);border:1px solid rgba(24,95,165,.3);padding:6px 14px;font-size:12px;font-weight:700;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;display:inline-flex;align-items:center;gap:6px">📅 Pra Hoje</button>
-        <button onclick="sortByDate('editais','asc')" title="Mais antigo primeiro" style="width:34px;height:34px;border-radius:50%;background:var(--nh);border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s;box-shadow:0 2px 8px rgba(24,95,165,.35)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-        <button onclick="sortByDate('editais','desc')" title="Mais recente primeiro" style="width:34px;height:34px;border-radius:50%;background:var(--nh);border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s;box-shadow:0 2px 8px rgba(24,95,165,.35)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button>
+        <button id="btn-prahoje-editais" onclick="filtrarPraHojeEditais()" style="background:rgba(13,148,136,.15);color:var(--nh);border:1px solid rgba(13,148,136,.3);padding:6px 14px;font-size:12px;font-weight:700;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;display:inline-flex;align-items:center;gap:6px">📅 Pra Hoje</button>
+        <button onclick="sortByDate('editais','asc')" title="Mais antigo primeiro" style="width:34px;height:34px;border-radius:50%;background:var(--nh);border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s;box-shadow:0 2px 8px rgba(13,148,136,.35)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+        <button onclick="sortByDate('editais','desc')" title="Mais recente primeiro" style="width:34px;height:34px;border-radius:50%;background:var(--nh);border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s;box-shadow:0 2px 8px rgba(13,148,136,.35)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button>
       </div>
       <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
         <div class="pills" id="pills-editais" style="margin-bottom:0;flex:1"></div>
@@ -1001,12 +1001,12 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
       <div class="toolbar">
         <span style="font-size:11px;color:var(--t3);background:var(--s2);border:1px solid var(--b1);padding:6px 12px;border-radius:6px">⚡ Populado automaticamente via Editais</span>
         <div class="search"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg><input placeholder="Buscar..." id="q-andamento" oninput="doQ('andamento')"></div>
-        <span style="font-size:11px;color:var(--t3);background:var(--nha2);border:1px solid rgba(24,95,165,.15);padding:4px 10px;border-radius:6px">⚡ ADJU = sim → Finalizados</span>
-        <button onclick="imprimirAba('andamento')" title="Imprimir / PDF" style="background:rgba(24,95,165,.12);border:1px solid rgba(24,95,165,.25);color:var(--nh);padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>Imprimir</button>
+        <span style="font-size:11px;color:var(--t3);background:var(--nha2);border:1px solid rgba(13,148,136,.15);padding:4px 10px;border-radius:6px">⚡ ADJU = sim → Finalizados</span>
+        <button onclick="imprimirAba('andamento')" title="Imprimir / PDF" style="background:rgba(13,148,136,.12);border:1px solid rgba(13,148,136,.25);color:var(--nh);padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>Imprimir</button>
         <button onclick="exportarExcel('andamento')" title="Exportar Excel" style="background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.25);color:#22c55e;padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Excel</button>
-        <button id="btn-prahoje" onclick="filtrarPraHoje()" style="background:rgba(24,95,165,.15);color:var(--nh);border:1px solid rgba(24,95,165,.3);padding:6px 14px;font-size:12px;font-weight:700;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;transition:all .15s;display:inline-flex;align-items:center;gap:6px">📅 Pra Hoje</button>
-        <button onclick="sortByDate('andamento','asc')" title="Mais antigo primeiro" style="width:34px;height:34px;border-radius:50%;background:var(--nh);border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s;box-shadow:0 2px 8px rgba(24,95,165,.35)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-        <button onclick="sortByDate('andamento','desc')" title="Mais recente primeiro" style="width:34px;height:34px;border-radius:50%;background:var(--nh);border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s;box-shadow:0 2px 8px rgba(24,95,165,.35)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button>
+        <button id="btn-prahoje" onclick="filtrarPraHoje()" style="background:rgba(13,148,136,.15);color:var(--nh);border:1px solid rgba(13,148,136,.3);padding:6px 14px;font-size:12px;font-weight:700;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;transition:all .15s;display:inline-flex;align-items:center;gap:6px">📅 Pra Hoje</button>
+        <button onclick="sortByDate('andamento','asc')" title="Mais antigo primeiro" style="width:34px;height:34px;border-radius:50%;background:var(--nh);border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s;box-shadow:0 2px 8px rgba(13,148,136,.35)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+        <button onclick="sortByDate('andamento','desc')" title="Mais recente primeiro" style="width:34px;height:34px;border-radius:50%;background:var(--nh);border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s;box-shadow:0 2px 8px rgba(13,148,136,.35)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button>
       </div>
       <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
         <div class="pills" id="pills-andamento" style="margin-bottom:0;flex:1"></div>
@@ -1021,7 +1021,7 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
     <div class="page" id="page-finalizados">
       <div class="stats" id="st-finalizados"></div>
       <div class="toolbar">
-        <button onclick="imprimirAba('finalizados')" title="Imprimir / PDF" style="background:rgba(24,95,165,.12);border:1px solid rgba(24,95,165,.25);color:var(--nh);padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>Imprimir</button>
+        <button onclick="imprimirAba('finalizados')" title="Imprimir / PDF" style="background:rgba(13,148,136,.12);border:1px solid rgba(13,148,136,.25);color:var(--nh);padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>Imprimir</button>
         <button onclick="exportarExcel('finalizados')" title="Exportar Excel" style="background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.25);color:#22c55e;padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Excel</button>
         <div class="search"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg><input placeholder="Buscar finalizado..." id="q-finalizados" oninput="doQ('finalizados')"></div>
         <span style="font-size:11px;color:var(--t3)">Preenchido automaticamente quando ADJU = sim em Andamento</span>
@@ -1072,9 +1072,9 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
           <span class="cor-opt" data-cor="#ef4444" style="width:24px;height:24px;border-radius:50%;background:#ef4444;cursor:pointer;border:2px solid transparent" onclick="selecionarCor(this)"></span>
           <span class="cor-opt" data-cor="#10b981" style="width:24px;height:24px;border-radius:50%;background:#10b981;cursor:pointer;border:2px solid transparent" onclick="selecionarCor(this)"></span>
           <span class="cor-opt" data-cor="#ec4899" style="width:24px;height:24px;border-radius:50%;background:#ec4899;cursor:pointer;border:2px solid transparent" onclick="selecionarCor(this)"></span>
-          <span class="cor-opt" data-cor="#185FA5" style="width:24px;height:24px;border-radius:50%;background:#185FA5;cursor:pointer;border:2px solid transparent" onclick="selecionarCor(this)"></span>
+          <span class="cor-opt" data-cor="#0D9488" style="width:24px;height:24px;border-radius:50%;background:#0D9488;cursor:pointer;border:2px solid transparent" onclick="selecionarCor(this)"></span>
           <span class="cor-opt" data-cor="#8b5cf6" style="width:24px;height:24px;border-radius:50%;background:#8b5cf6;cursor:pointer;border:2px solid transparent" onclick="selecionarCor(this)"></span>
-          <input type="color" id="emp-novo-cor" value="#185FA5" style="width:24px;height:24px;border:none;background:none;cursor:pointer;border-radius:50%;padding:0" title="Cor personalizada">
+          <input type="color" id="emp-novo-cor" value="#0D9488" style="width:24px;height:24px;border:none;background:none;cursor:pointer;border-radius:50%;padding:0" title="Cor personalizada">
         </div>
       </div>
     </div>
@@ -1108,7 +1108,7 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
           <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4"/></svg>
           Registrar Vitória
         </button>
-        <button onclick="imprimirAba('ganhas')" title="Imprimir / PDF" style="background:rgba(24,95,165,.12);border:1px solid rgba(24,95,165,.25);color:var(--nh);padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>Imprimir</button>
+        <button onclick="imprimirAba('ganhas')" title="Imprimir / PDF" style="background:rgba(13,148,136,.12);border:1px solid rgba(13,148,136,.25);color:var(--nh);padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>Imprimir</button>
         <button onclick="exportarExcel('ganhas')" title="Exportar Excel" style="background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.25);color:#22c55e;padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Outfit,sans-serif;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Excel</button>
         <div class="search"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg><input placeholder="Buscar..." id="q-ganhas" oninput="doQ('ganhas')"></div>
       </div>
@@ -1387,7 +1387,7 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
           <button onclick="calHoje()" style="background:var(--s2);border:1px solid var(--b1);color:var(--t3);padding:6px 14px;border-radius:8px;cursor:pointer;font-size:12px">Hoje</button>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-          <span style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--t3)"><span style="width:10px;height:10px;border-radius:2px;background:#185FA5;display:inline-block"></span>Disputa</span>
+          <span style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--t3)"><span style="width:10px;height:10px;border-radius:2px;background:#0D9488;display:inline-block"></span>Disputa</span>
           <span style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--t3)"><span style="width:10px;height:10px;border-radius:2px;background:#3b82f6;display:inline-block"></span>Reabertura</span>
           <a id="btn-google-cal" href="#" target="_blank" style="background:#22c55e;color:#000;border:none;padding:7px 14px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer;text-decoration:none;display:flex;align-items:center;gap:6px">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
@@ -1479,7 +1479,7 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
     <div class="fg"><label>Recurso</label><select id="a-rec"><option value="">-</option><option>sim</option><option>não</option></select></div>
     <div class="fg fc"><label>Resumo do Andamento</label><textarea id="a-resumo"></textarea></div>
     <div class="fsec">Resultado ⚡</div>
-    <div class="fg" style="border:1px solid rgba(24,95,165,.2);border-radius:8px;padding:10px;background:var(--nha2)">
+    <div class="fg" style="border:1px solid rgba(13,148,136,.2);border-radius:8px;padding:10px;background:var(--nha2)">
       <label style="color:var(--nh)">ADJU — sim copia para Finalizados automaticamente</label>
       <select id="a-adju"><option value="">-</option><option>sim</option><option>não</option></select>
     </div>
@@ -1511,7 +1511,7 @@ textarea{resize:vertical;min-height:70px;line-height:1.6}
     <div class="fg"><label>Vencimento</label><input type="date" id="g-venc"></div>
     <div class="fsec">Recomposição Contratual</div>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
-      <button type="button" class="btn-recomp-tab active" onclick="showRecomp(1)" id="rtab-1" style="padding:5px 12px;font-size:12px;font-weight:600;border-radius:6px;cursor:pointer;border:1px solid rgba(24,95,165,.3);background:rgba(24,95,165,.15);color:var(--nh);font-family:Outfit,sans-serif">Recomp 1</button>
+      <button type="button" class="btn-recomp-tab active" onclick="showRecomp(1)" id="rtab-1" style="padding:5px 12px;font-size:12px;font-weight:600;border-radius:6px;cursor:pointer;border:1px solid rgba(13,148,136,.3);background:rgba(13,148,136,.15);color:var(--nh);font-family:Outfit,sans-serif">Recomp 1</button>
       <button type="button" class="btn-recomp-tab" onclick="showRecomp(2)" id="rtab-2" style="padding:5px 12px;font-size:12px;font-weight:600;border-radius:6px;cursor:pointer;border:1px solid var(--b1);background:var(--s2);color:var(--t2);font-family:Outfit,sans-serif">Recomp 2</button>
       <button type="button" class="btn-recomp-tab" onclick="showRecomp(3)" id="rtab-3" style="padding:5px 12px;font-size:12px;font-weight:600;border-radius:6px;cursor:pointer;border:1px solid var(--b1);background:var(--s2);color:var(--t2);font-family:Outfit,sans-serif">Recomp 3</button>
       <button type="button" class="btn-recomp-tab" onclick="showRecomp(4)" id="rtab-4" style="padding:5px 12px;font-size:12px;font-weight:600;border-radius:6px;cursor:pointer;border:1px solid var(--b1);background:var(--s2);color:var(--t2);font-family:Outfit,sans-serif">Recomp 4</button>
@@ -1660,6 +1660,26 @@ const firebaseConfig = {
 };
 firebase.initializeApp(firebaseConfig);
 const db = firebase.firestore();
+
+// ── MODO DEMO ── bypass login para visualização
+(function(){
+  var loginScreen = document.getElementById('login-screen');
+  var appBody = document.getElementById('sb');
+  var topbar = document.querySelector('.topbar');
+  var mainEl = document.getElementById('main');
+  if(loginScreen) loginScreen.style.display='none';
+  if(appBody){ appBody.style.display='flex'; appBody.style.removeProperty('display'); appBody.removeAttribute('style'); appBody.style.display=''; }
+  if(topbar) topbar.style.display='flex';
+  if(mainEl) mainEl.style.display='flex';
+  // set fake user name
+  var uname = document.getElementById('user-name');
+  var uinfo = document.getElementById('user-info');
+  if(uname) uname.textContent='Demo';
+  if(uinfo) uinfo.style.display='flex';
+  // init app
+  setTimeout(function(){ if(typeof go==='function') go('resumo'); }, 100);
+  setTimeout(function(){ if(typeof verificarPrimeiroAcesso==='function') verificarPrimeiroAcesso(); }, 300);
+})();
 // Usar long polling para evitar erros de WebChannel em alguns ambientes
 db.settings({
   experimentalAutoDetectLongPolling: true,
@@ -1837,7 +1857,7 @@ function atualizarSelectsEmpresas(){
   if(sb){
     sb.innerHTML = EMPRESAS.map(function(e){
       var nid = 'nav-emp-'+e.nome;
-      var cor = e.cor||'#185FA5';
+      var cor = e.cor||'#0D9488';
       var badges = getCertBadge(e.nome);
       var badgeHtml = '';
       if(badges && badges.length){
@@ -2419,7 +2439,7 @@ function renderDocRow(emp,doc){
   r+='</select></td>';
   r+='<td style="padding:10px 14px;"><input type="text" value="'+(doc.observacoes||'').replace(/"/g,'&quot;')+'" id="dc-obs-'+sid+'" placeholder="Observações" style="background:transparent;border:none;border-bottom:1px dashed rgba(255,255,255,.1);color:var(--t3);font-size:12px;width:100%;outline:none;padding:2px 0;font-family:Outfit,sans-serif;min-width:180px"></td>';
   r+='<td style="padding:10px 14px;text-align:center"><div style="display:flex;gap:4px;justify-content:center">';
-  r+='<button onclick="saveDocRow(\''+emp+'\','+doc.id+')" style="background:rgba(24,95,165,.1);color:var(--nh);border:1px solid rgba(24,95,165,.2);padding:4px 8px;border-radius:5px;cursor:pointer;font-size:11px;font-weight:600">💾</button>';
+  r+='<button onclick="saveDocRow(\''+emp+'\','+doc.id+')" style="background:rgba(13,148,136,.1);color:var(--nh);border:1px solid rgba(13,148,136,.2);padding:4px 8px;border-radius:5px;cursor:pointer;font-size:11px;font-weight:600">💾</button>';
   r+='<button onclick="deleteDoc(\''+emp+'\','+doc.id+')" style="background:rgba(239,68,68,.08);color:var(--r2);border:1px solid rgba(239,68,68,.15);padding:4px 8px;border-radius:5px;cursor:pointer;font-size:11px;font-weight:600">✕</button>';
   r+='</div></td>';
   r+='</tr>';
@@ -3057,7 +3077,7 @@ function filtrarPraHojeEditais(){
 
   if(active){
     btn.setAttribute('data-active','0');
-    btn.style.background='rgba(24,95,165,.15)';btn.style.color='var(--nh)';btn.innerHTML='📅 Pra Hoje';
+    btn.style.background='rgba(13,148,136,.15)';btn.style.color='var(--nh)';btn.innerHTML='📅 Pra Hoje';
     FIL['editais']=ALL['editais'].slice();
     PG['editais']=1;renderPills('editais',ALL['editais'],FIL['editais']);renderTbl('editais');
     return;
@@ -3100,7 +3120,7 @@ function filtrarPraHoje(){
 
   if(!PRAHOJE_ACTIVE){
     // Desativar filtro
-    if(btn){btn.style.background='rgba(24,95,165,.15)';btn.style.color='var(--nh)';btn.textContent='📅 Pra Hoje';}
+    if(btn){btn.style.background='rgba(13,148,136,.15)';btn.style.color='var(--nh)';btn.textContent='📅 Pra Hoje';}
     FIL['andamento']=ALL['andamento'].slice();
     PG['andamento']=1;
     renderPills('andamento',ALL['andamento'],FIL['andamento']);
@@ -3162,7 +3182,7 @@ function applyFilters(k){
   if(k==='andamento'&&PRAHOJE_ACTIVE){
     PRAHOJE_ACTIVE=false;
     var btn=document.getElementById('btn-prahoje');
-    if(btn){btn.style.background='rgba(24,95,165,.15)';btn.style.color='var(--nh)';btn.innerHTML='📅 Pra Hoje';}
+    if(btn){btn.style.background='rgba(13,148,136,.15)';btn.style.color='var(--nh)';btn.innerHTML='📅 Pra Hoje';}
   }
   var emp=EMP_FILTER[k]||null;
   var cor=STATUS_FILTER[k]||null;
@@ -3343,7 +3363,7 @@ function renderPills(k,rows,filtrados){
   var cats={
     yellow:  {lbl:'Em Disputa',    cor:'#eab308', bg:'rgba(234,179,8,.12)',   count:0},
     aguard:  {lbl:'Aguardando',    cor:'#3b82f6', bg:'rgba(59,130,246,.12)',  count:0},
-    recurso: {lbl:'Com Recurso',   cor:'#185FA5', bg:'rgba(24,95,165,.12)',  count:0},
+    recurso: {lbl:'Com Recurso',   cor:'#0D9488', bg:'rgba(13,148,136,.12)',  count:0},
     dark:    {lbl:'Sem status',    cor:'#555',    bg:'rgba(100,100,100,.15)', count:0}
   };
   rowsAtivos.forEach(function(r){
@@ -3513,7 +3533,7 @@ function empColor(e){
   return m[String(e).trim()]||'#64748b';
 }
 function empBg(e){
-  var m={'VISE':'rgba(234,179,8,.12)','SOS':'rgba(34,197,94,.12)','SAUTEC':'rgba(59,130,246,.12)','SOS FILIAL':'rgba(239,68,68,.12)','ONLAV':'rgba(6,182,212,.12)','ENGEMED':'rgba(236,72,153,.12)','POTIGUAR':'rgba(24,95,165,.12)'};
+  var m={'VISE':'rgba(234,179,8,.12)','SOS':'rgba(34,197,94,.12)','SAUTEC':'rgba(59,130,246,.12)','SOS FILIAL':'rgba(239,68,68,.12)','ONLAV':'rgba(6,182,212,.12)','ENGEMED':'rgba(236,72,153,.12)','POTIGUAR':'rgba(13,148,136,.12)'};
   return m[String(e).trim()]||'rgba(100,116,139,.12)';
 }
 function kfieldStatic(lbl,val){
@@ -3848,8 +3868,8 @@ function imprimirAba(k){
     '<style>'+
     '*{box-sizing:border-box;margin:0;padding:0}'+
     'body{font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#1f2937;background:#fff;padding:20px 24px;-webkit-print-color-adjust:exact;print-color-adjust:exact}'+
-    '.hd{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:3px solid #185FA5;padding-bottom:10px;margin-bottom:12px}'+
-    '.hd-left h1{font-size:22px;color:#185FA5;font-weight:900;letter-spacing:-0.5px}'+
+    '.hd{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:3px solid #0D9488;padding-bottom:10px;margin-bottom:12px}'+
+    '.hd-left h1{font-size:22px;color:#0D9488;font-weight:900;letter-spacing:-0.5px}'+
     '.hd-left .sub{font-size:10px;color:#6b7280;margin-top:3px}'+
     'table{width:100%;border-collapse:collapse;font-size:10px}'+
     'thead tr{background:#1f2937 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}'+
@@ -3929,7 +3949,7 @@ function showRecomp(n){
     if(p) p.style.display=i===n?'':'none';
     if(t){
       if(i===n){
-        t.style.background='rgba(24,95,165,.15)';t.style.color='var(--nh)';t.style.borderColor='rgba(24,95,165,.3)';
+        t.style.background='rgba(13,148,136,.15)';t.style.color='var(--nh)';t.style.borderColor='rgba(13,148,136,.3)';
       } else {
         t.style.background='var(--s2)';t.style.color='var(--t2)';t.style.borderColor='var(--b1)';
       }
@@ -4077,7 +4097,7 @@ function renderCard(k,row,abs){
       if(_gVd){
         var _gHoje=new Date(); _gHoje.setHours(0,0,0,0);
         var _gDias=Math.round((_gVd-_gHoje)/86400000);
-        var _gCor=_gDias<0?'#ef4444':_gDias<=30?'#185FA5':_gDias<=90?'#eab308':'#22c55e';
+        var _gCor=_gDias<0?'#ef4444':_gDias<=30?'#0D9488':_gDias<=90?'#eab308':'#22c55e';
         var _gTxt=_gDias<0?'Vencido há '+Math.abs(_gDias)+'d':_gDias===0?'HOJE':_gDias<=60?_gDias+'d':'~'+Math.round(_gDias/30)+'m';
         h+='<span onclick="event.stopPropagation()" title="Vencimento: '+_gVenc+'" style="display:inline-flex;align-items:center;gap:3px;background:'+_gCor+'22;border:1px solid '+_gCor+'55;color:'+_gCor+';border-radius:6px;padding:2px 7px;font-size:11px;font-weight:700;cursor:default">⏱ '+_gTxt+'</span>';
       }
@@ -4179,7 +4199,7 @@ function renderCard(k,row,abs){
         var _diffMs=_vd-_hoje;
         var _diffDias=Math.round(_diffMs/86400000);
         var _diffMeses=Math.round(_diffDias/30);
-        var _vencCor=_diffDias<0?'#ef4444':_diffDias<=30?'#185FA5':_diffDias<=90?'#eab308':'#22c55e';
+        var _vencCor=_diffDias<0?'#ef4444':_diffDias<=30?'#0D9488':_diffDias<=90?'#eab308':'#22c55e';
         var _vencTxt=_diffDias<0
           ?'Vencido há '+Math.abs(_diffDias)+'d'
           :_diffDias===0?'Vence HOJE'
@@ -4737,7 +4757,7 @@ async function copiarParaFinalizados(andRow){
 }
 
 
-var _corSelecionada = '#185FA5';
+var _corSelecionada = '#0D9488';
 
 function selecionarCor(el){
   document.querySelectorAll('.cor-opt').forEach(function(c){ c.style.border='2px solid transparent'; });
@@ -4770,7 +4790,7 @@ function renderListaEmpresas(){
     return;
   }
   lista.innerHTML = EMPRESAS.map(function(e,i){
-    var cor = e.cor||'#185FA5';
+    var cor = e.cor||'#0D9488';
     var extras = [e.cnpj, e.cidade, e.socio?'Sócio: '+e.socio:''].filter(Boolean).join(' · ');
     return '<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 12px;background:#111;border-radius:8px;border-left:3px solid '+cor+';gap:8px">'+
       '<div style="flex:1;min-width:0">'+
@@ -4790,7 +4810,7 @@ function adicionarEmpresa(){
   var fantasia = gv('emp-fantasia').toUpperCase();
   var razao    = gv('emp-razao');
   var cnpj     = gv('emp-cnpj');
-  var cor      = gv('emp-novo-cor') || _corSelecionada || '#185FA5';
+  var cor      = gv('emp-novo-cor') || _corSelecionada || '#0D9488';
   if(!fantasia){ toast('Digite o nome fantasia','err'); return; }
   if(EMPRESAS.find(function(e){return e.nome.toUpperCase()===fantasia;})){
     toast('Empresa já existe','err'); return;
@@ -5048,7 +5068,7 @@ function updateCardColor(k, rowIdx){
   // Atualizar borda esquerda
   var corMap={
     green:'#22c55e', red:'#ef4444', yellow:'#eab308',
-    orange:'#185FA5', blue:'#3b82f6', dark:'#1e1e1e'
+    orange:'#0D9488', blue:'#3b82f6', dark:'#1e1e1e'
   };
   if(corMap[cor]) card.style.borderLeftColor=corMap[cor];
 }
@@ -5524,7 +5544,7 @@ function mostrarNotificacoes(avisos){
   banner.id = 'notif-banner';
   banner.style.cssText = 'position:fixed;bottom:20px;right:20px;z-index:999;display:flex;flex-direction:column;gap:8px;max-width:360px';
   avisos.slice(0,5).forEach(function(a){
-    var cor = a.dias===0?'#ef4444':a.dias<=3?'#185FA5':a.dias<=7?'#eab308':'#60a5fa';
+    var cor = a.dias===0?'#ef4444':a.dias<=3?'#0D9488':a.dias<=7?'#eab308':'#60a5fa';
     var urgLabel = a.disputa
       ? (a.dias===0?'DISPUTA HOJE':'DISPUTA AMANHÃ')
       : (a.dias===0?'VENCE HOJE':a.dias<=3?'VENCE EM '+a.dias+'d':a.dias<=7?'VENCE EM '+a.dias+'d':'VENCE EM '+a.dias+'d');
@@ -5611,7 +5631,7 @@ async function carregarEmpresasDoc(){
 function renderEmpresas(){
   var g = document.getElementById('emp-grid');
   g.innerHTML = EMPRESAS.map(function(e){
-    var cor = e.cor||'#185FA5';
+    var cor = e.cor||'#0D9488';
     return '<button class="emp-btn'+(e.nome===empSelecionada?' on':'')+'" onclick="selEmp(\''+e.nome+'\')" '+
       'style="'+(e.nome===empSelecionada?'border-color:'+cor+';':'')+'">'+
       '<div class="emp-dot" style="background:'+cor+'"></div>'+
@@ -5779,7 +5799,7 @@ function renderBody(){
       }
       if(isCalc){
         var vt = calcLinha(linha);
-        return '<td><input type="text" value="'+fmtMoeda(vt)+'" readonly tabindex="-1" style="text-align:right;font-weight:700;color:#185FA5"></td>';
+        return '<td><input type="text" value="'+fmtMoeda(vt)+'" readonly tabindex="-1" style="text-align:right;font-weight:700;color:#0D9488"></td>';
       }
       var inputType = isMoeda ? 'text' : 'text';
       var align = (isMoeda||c.tipo==='num') ? 'text-align:right' : '';
@@ -6063,7 +6083,7 @@ function gerarDocumento(preview){
 
   // Logo da empresa
   var empObj = EMPRESAS.find(function(e){return e.nome===empSelecionada;})||{};
-  var corEmp = empObj.cor||'#185FA5';
+  var corEmp = empObj.cor||'#0D9488';
 
   var html = '';
   if(tipoDoc==='proposta') html=gerarHTMLProposta(emp,orgao,setor,modal,proc,obj,cidade,dataFmt,corEmp);
@@ -6439,7 +6459,7 @@ function renderListaSemanal(){
 
   var hoje2=new Date(); hoje2.setHours(0,0,0,0);
   lista.innerHTML = eventos.map(function(e,i){
-    var cor=e.tipo==='disputa'?'#185FA5':'#3b82f6';
+    var cor=e.tipo==='disputa'?'#0D9488':'#3b82f6';
     var empCor=EMPCORES[e.emp]||'#888';
     var icone=e.tipo==='disputa'?'⚡':'🔄';
     var gcLink=criarLinkGoogleCal(e);
@@ -6540,7 +6560,7 @@ function renderCalendario(){
     var dataAtual = new Date(_calAno, _calMes, d);
     var isHoje = dataAtual.getTime()===hoje.getTime();
     var evs = evMap[d]||[];
-    var bg = isHoje ? 'background:rgba(24,95,165,.1);' : '';
+    var bg = isHoje ? 'background:rgba(13,148,136,.1);' : '';
     var numStyle = isHoje ? 'color:var(--nh);font-weight:800;' : 'color:var(--t2);';
     var col = (primeiroDia+d-1)%7;
     var borderR = col<6 ? 'border-right:1px solid var(--b1);' : '';
@@ -6548,7 +6568,7 @@ function renderCalendario(){
     h += '<div style="min-height:80px;'+borderR+'border-bottom:1px solid var(--b1);padding:6px;'+bg+'">';
     h += '<div style="font-size:13px;'+numStyle+'margin-bottom:4px">'+d+'</div>';
     evs.slice(0,3).forEach(function(e){
-      var cor = e.tipo==='disputa'?'#185FA5':'#3b82f6';
+      var cor = e.tipo==='disputa'?'#0D9488':'#3b82f6';
       var empCor = EMPCORES[e.emp]||'#888';
       h += '<div style="background:'+cor+';border-radius:3px;padding:2px 5px;margin-bottom:2px;font-size:10px;color:#000;font-weight:600;overflow:hidden;white-space:nowrap;text-overflow:ellipsis" title="'+e.emp+' · '+e.licit+'">';
       h += '<span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:'+empCor+';margin-right:3px;vertical-align:middle"></span>';
@@ -6579,7 +6599,7 @@ function renderCalendario(){
   window._calEventos = eventos;
 
   lista.innerHTML = eventos.map(function(e,i){
-    var cor = e.tipo==='disputa'?'#185FA5':'#3b82f6';
+    var cor = e.tipo==='disputa'?'#0D9488':'#3b82f6';
     var empCor = EMPCORES[e.emp]||'#888';
     var icone = e.tipo==='disputa'?'⚡':'🔄';
     var gcLink = criarLinkGoogleCal(e);
@@ -6775,7 +6795,7 @@ function renderTarefaCard(t, hoje){
     var dp = new Date(t.prazo); dp.setHours(0,0,0,0);
     var diff = Math.round((dp-hoje)/86400000);
     // diff>=0 = ok/hoje, diff<0 = vencido (só depois da meia noite do dia)
-    var pCor = concluida?'var(--t3)':diff<0?'#ef4444':diff===0?'#185FA5':diff<=2?'#eab308':'#22c55e';
+    var pCor = concluida?'var(--t3)':diff<0?'#ef4444':diff===0?'#0D9488':diff<=2?'#eab308':'#22c55e';
     var pTxt = diff<0?'Vencido há '+Math.abs(diff)+'d':diff===0?'Hoje':diff===1?'Amanhã':'Em '+diff+'d';
     prazoHtml = '<span style="font-size:10px;color:'+pCor+';font-weight:700">📅 '+pTxt+'</span>';
   }
@@ -6969,7 +6989,7 @@ function marcarSalvoPreview(idx){
 function mostrarPreviewEvento(idx){
   var e = (window._calEventos||[])[idx];
   if(!e) return;
-  var cor = e.tipo==='disputa'?'#185FA5':'#3b82f6';
+  var cor = e.tipo==='disputa'?'#0D9488':'#3b82f6';
   var empCor = EMPCORES[e.emp]||'#888';
   var icone = e.tipo==='disputa'?'⚡':'🔄';
   var gcLink = criarLinkGoogleCal(e);
@@ -7068,7 +7088,7 @@ function verificarNotificacoesCalendario(){
 
 function mostrarNotificacoesCalendario(alertas){
   alertas.forEach(function(a){
-    var cor = a.tipo==='disputa'?'#185FA5':'#3b82f6';
+    var cor = a.tipo==='disputa'?'#0D9488':'#3b82f6';
     var icone = a.tipo==='disputa'?'⚡':'🔄';
     var msg = a.diffMin===0 ? 'AGORA!' : 'em '+a.diffMin+' minutos';
     var n = document.createElement('div');
@@ -7332,18 +7352,18 @@ function toggleTheme(){
     <div style="background:#161616;border:1px solid #252525;border-radius:22px;padding:44px 40px;max-width:540px;width:95vw;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.6)">
 
       <!-- Logo LicitaBase -->
-      <div style="display:inline-flex;align-items:center;justify-content:center;width:68px;height:68px;border-radius:18px;background:rgba(24,95,165,.15);border:1px solid rgba(24,95,165,.3);margin-bottom:20px">
+      <div style="display:inline-flex;align-items:center;justify-content:center;width:68px;height:68px;border-radius:18px;background:rgba(13,148,136,.15);border:1px solid rgba(13,148,136,.3);margin-bottom:20px">
         <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <ellipse cx="17" cy="7" rx="7" ry="3" stroke="#185FA5" stroke-width="1.8"/>
-          <path d="M10 7v20c0 1.66 3.13 3 7 3s7-1.34 7-3V7" stroke="#185FA5" stroke-width="1.8" fill="none"/>
-          <ellipse cx="17" cy="15" rx="7" ry="3" stroke="#185FA5" stroke-width="1.8"/>
-          <ellipse cx="17" cy="23" rx="7" ry="3" stroke="#185FA5" stroke-width="1.8"/>
+          <ellipse cx="17" cy="7" rx="7" ry="3" stroke="#0D9488" stroke-width="1.8"/>
+          <path d="M10 7v20c0 1.66 3.13 3 7 3s7-1.34 7-3V7" stroke="#0D9488" stroke-width="1.8" fill="none"/>
+          <ellipse cx="17" cy="15" rx="7" ry="3" stroke="#0D9488" stroke-width="1.8"/>
+          <ellipse cx="17" cy="23" rx="7" ry="3" stroke="#0D9488" stroke-width="1.8"/>
           <path d="M22 28l3 3M22 31l3-3" stroke="#1D9E75" stroke-width="1.8" stroke-linecap="round"/>
         </svg>
       </div>
 
-      <div style="font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#185FA5;margin-bottom:6px">Bem-vindo ao</div>
-      <div style="font-size:30px;font-weight:800;color:#f5f5f5;margin-bottom:6px">Licita<span style="color:#185FA5">Base</span></div>
+      <div style="font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#0D9488;margin-bottom:6px">Bem-vindo ao</div>
+      <div style="font-size:30px;font-weight:800;color:#f5f5f5;margin-bottom:6px">Licita<span style="color:#0D9488">Base</span></div>
       <div style="font-size:13px;color:#666;margin-bottom:32px;line-height:1.8">
         Sua central completa de gestão de licitações.<br>Configure em 3 passos simples e comece agora.
       </div>
@@ -7352,7 +7372,7 @@ function toggleTheme(){
       <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px;text-align:left">
 
         <div style="background:#111;border:1px solid #252525;border-radius:12px;padding:14px 18px;display:flex;align-items:center;gap:14px">
-          <div style="width:34px;height:34px;border-radius:10px;background:rgba(24,95,165,.15);border:1px solid rgba(24,95,165,.25);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:14px;font-weight:800;color:#185FA5">1</div>
+          <div style="width:34px;height:34px;border-radius:10px;background:rgba(13,148,136,.15);border:1px solid rgba(13,148,136,.25);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:14px;font-weight:800;color:#0D9488">1</div>
           <div>
             <div style="font-size:13px;font-weight:700;color:#f0f0f0;margin-bottom:2px">Cadastre suas empresas</div>
             <div style="font-size:11px;color:#555;line-height:1.5">Vá em <strong style="color:#888">Gerenciar Empresas</strong> na sidebar e adicione as empresas que participam de licitações.</div>
@@ -7378,7 +7398,7 @@ function toggleTheme(){
       </div>
 
       <!-- CTA -->
-      <button onclick="fecharBoasVindas()" style="width:100%;padding:14px;background:#185FA5;color:#fff;border:none;border-radius:12px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:.01em;transition:background .15s" onmouseover="this.style.background='#378ADD'" onmouseout="this.style.background='#185FA5'">
+      <button onclick="fecharBoasVindas()" style="width:100%;padding:14px;background:#0D9488;color:#fff;border:none;border-radius:12px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:.01em;transition:background .15s" onmouseover="this.style.background='#14B8A6'" onmouseout="this.style.background='#0D9488'">
         Começar agora →
       </button>
       <div style="font-size:11px;color:#444;margin-top:12px">Você pode acessar este guia novamente em Configurações</div>
